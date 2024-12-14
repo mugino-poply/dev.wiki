@@ -1,7 +1,7 @@
 Code du TP 9:
 [Code TP9](https://github.com/mugino-poply/dev/blob/main/TP9.py)
 
-Lien vers les fichiers html, python et js du coverage:
+Lien vers les fichiers nécessaires au coverage:
 [Coverage](https://github.com/mugino-poply/dev/tree/main/htmlcov)
 
 Tableau excel des tests unitaires:
