@@ -5,5 +5,3 @@
 [Wiki du TP 7](https://github.com/mugino-poply/dev/wiki/TP7)
 
 [Wiki du TP 9](https://github.com/mugino-poply/dev/wiki/TP9)
-
-par Hippolyte Amory
