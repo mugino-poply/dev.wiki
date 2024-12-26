@@ -16,4 +16,4 @@ Il comprend les fonctionnalités avancées suivantes:
 
 [Vidéo de présentation partie 1](https://youtu.be/nzUSR5bu2vI)
 
-[Vidéo de présentation partie 2](example.com)
+[Vidéo de présentation partie 2](https://youtu.be/nXLdSiODuUs)
