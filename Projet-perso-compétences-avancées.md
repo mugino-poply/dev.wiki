@@ -1,7 +1,7 @@
 Voici un petit jeu du démineur qui se joue dans le terminal, comprenant des fonctionnalités avancées de python.
 
 
-[Code](example.com)
+[Code](https://github.com/mugino-poply/dev/blob/main/demineur_modif.py)
 
 
 Il comprend les fonctionnalités avancées suivantes:
