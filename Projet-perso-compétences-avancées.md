@@ -14,6 +14,6 @@ Il comprend les fonctionnalités avancées suivantes:
 * Gestion de couleur via code ANSI
 
 
-[Vidéo de présentation partie 1](example.com)
+[Vidéo de présentation partie 1](https://youtu.be/nzUSR5bu2vI)
 
 [Vidéo de présentation partie 2](example.com)
